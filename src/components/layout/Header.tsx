@@ -121,7 +121,7 @@ export default function Header() {
           <Box sx={{ display: { xs: "none", lg: "flex" }, alignItems: "center", gap: 0.25, flexWrap: "wrap", justifyContent: "flex-end" }}>
             {mainNav.map((item) => {
               const active = router.pathname === item.href || (item.href !== "/" && router.pathname.startsWith(item.href));
-              const isDonate = item.label === "Donate";
+              const isDonate = item.label === "Support Apex";
               return (
                 <Button
                   key={item.label}

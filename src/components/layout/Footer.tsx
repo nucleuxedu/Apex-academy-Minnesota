@@ -57,9 +57,18 @@ export default function Footer() {
               >
                 {site.tagline}
               </Typography>
-              <Button variant="contained" color="secondary" onClick={openInquiry} href={`mailto:${site.email}`}>
-                Inquire
-              </Button>
+              <Stack direction="row" spacing={1.5} sx={{ flexWrap: "wrap" }}>
+                <Button component={NextLink} href="/get-started" variant="contained" color="secondary">
+                  Apply Now
+                </Button>
+                <Button
+                  variant="outlined"
+                  onClick={openInquiry}
+                  sx={{ color: "secondary.main", borderColor: "secondary.main" }}
+                >
+                  Request Info
+                </Button>
+              </Stack>
             </Grid>
 
             <Grid size={{ xs: 12, sm: 6, md: 3 }}>

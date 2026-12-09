@@ -12,22 +12,25 @@ const GivebutterWidget = dynamic(() => import("@/components/embeds/GivebutterWid
 export default function DonatePage() {
   return (
     <PageShell
-      title="Donate - Apex Academy Minnesota"
-      description="Invest in students at Apex Academy Minnesota who are being intentionally prepared to lead with clarity and virtue."
+      title="Support Apex - Apex Preparatory Academy of Minnesota"
+      description="Support students at Apex Preparatory Academy of Minnesota through scholarships, donor gifts, and corporate sponsorships."
       showWhatSetsApart={false}
       sidebar={<LinkCard title="Program" links={programLinks} />}
     >
+      <Typography variant="overline" sx={{ display: "block", mb: 1, color: "text.secondary" }}>
+        Giving & Partnerships
+      </Typography>
       <Typography variant="h1" sx={{ mb: 2 }}>
-        Invest in Our Youth
+        Support Apex
       </Typography>
       <Typography variant="body1" sx={{ mb: 2 }}>
-        Students at Apex Academy Minnesota are being intentionally prepared to lead with clarity and virtue. Guided by Biblical principles, we combine academic rigor with love and compassion, to equip young people with an exceptional, Christ centered education that will transform our world.
+        Students at Apex Preparatory Academy of Minnesota are being intentionally prepared for life beyond the game. Through faith-based college preparatory education and elite athletic development in downtown St. Paul, we equip young people to become responsible leaders of purpose.
       </Typography>
       <Typography variant="body1" sx={{ mb: 2 }}>
-        As an independent, non profit, classical Christian school, we are not subsidized by any church, government, or religious organization. We are funded through tuition and program fees, annual charitable contributions, occasional capital campaigns and monthly contributions.
+        Your generosity funds student scholarships, academic resources, residential life, and athletic development. Both individual donors and corporate sponsors play a vital role in expanding access for deserving domestic and international students.
       </Typography>
       <Typography variant="body1" sx={{ mb: 3 }}>
-        When you give to Apex Academy Minnesota, you are making a lifetime investment in the lives of students who have chosen an exceptional education.
+        When you give to Apex Preparatory Academy of Minnesota, you are making a lasting investment in the next generation of leaders.
       </Typography>
       <Typography variant="h2" sx={{ mb: 1 }}>
         Ways to Give

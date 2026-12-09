@@ -1,9 +1,10 @@
 export const site = {
-  name: "Apex academy Minnesota",
-  tagline: "Grounded in Truth. Guided by Wisdom. Marked by Virtue.",
+  name: "Apex Preparatory Academy of Minnesota",
+  shortName: "Apex Prep",
+  tagline: "Faith. Education. Athletics. Purpose.",
   description:
-    "Apex Academy Minnesota is a private school, in Chisago City, MN, where we love well in pursuit of Excellence, through a classical education.",
-  url: "https://veritasclassical.org/",
+    "Apex Preparatory Academy of Minnesota is a faith-based college preparatory institution in downtown St. Paul, Minnesota, developing tomorrow's leaders through academic excellence, elite athletic training, character development, and spiritual growth.",
+  url: "https://apex-academy-minnesota.vercel.app/",
   phoneDisplay: "763.670.0793",
   phoneTel: "7636700793",
   admissionsPhoneDisplay: "651.462.3894",
@@ -11,7 +12,7 @@ export const site = {
   factsPhoneDisplay: "1 877-303-3039",
   factsPhoneTel: "18773033039",
   email: "info@apexacademyminnesota.org",
-  generalEmail: "v@Apex classical.org",
+  generalEmail: "info@apexacademyminnesota.org",
   presidentEmail: "President@apexacademyminnesota.org",
   hours: "Monday – Friday: 8:00 AM – 3:30 PM",
   taxId: "26-2949017",
@@ -21,18 +22,14 @@ export const site = {
     mobileRetina: "/images/logo.png",
     width: 421,
     height: 110,
-    alt: "Minnesota Preparatory Academy Logo",
+    alt: "Apex Preparatory Academy of Minnesota Logo",
   },
   favicon: "/favicon.ico",
   appleIcon: "/images/logo.png",
   locations: [
     {
-      title: "Apex academy Minnesota",
-      lines: ["11723 Stinson Avenue", "Chisago City, MN 55013"],
-    },
-    {
-      title: "Apex chapel",
-      lines: ["34888 Kable Avenue", "North Branch, MN 55056"],
+      title: "Apex Preparatory Academy of Minnesota",
+      lines: ["Downtown St. Paul Campus", "St. Paul, Minnesota"],
     },
   ],
   social: [
@@ -53,7 +50,7 @@ export const site = {
     },
   },
   copyright:
-    "Apex academy Minnesota is a private K-12 school serving Chisago City, MN.",
+    "Apex Preparatory Academy of Minnesota is a faith-based college preparatory and athletic institution in Downtown St. Paul, Minnesota.",
   inquiryFormSrc: "https://api.leadconnectorhq.com/widget/form/uMUqtnL839IeTkgFajGQ",
   contactFormSrc: "https://api.leadconnectorhq.com/widget/form/QRvSMV7Wwj8onyoDkoZ7",
   givebutterId: "pdQN9j",
@@ -77,24 +74,69 @@ export type NavItem = { label: string; href: string; children?: NavChild[] };
 
 export const mainNav: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "Academics", href: "/academics" },
-  { label: "Student Life", href: "/student-life" },
+  {
+    label: "About Apex",
+    href: "/about",
+    children: [
+      { label: "Mission, Vision & Leadership", href: "/about" },
+      { label: "Core Values", href: "/core-values" },
+      { label: "Statement of Faith", href: "/statement-of-faith" },
+      { label: "Testimonials", href: "/testimonials" },
+      { label: "Calendar", href: "/calendar" },
+    ],
+  },
+  {
+    label: "Academics",
+    href: "/academics",
+    children: [
+      { label: "Academic Pathways", href: "/academics" },
+      { label: "College Prep & NCAA Eligibility", href: "/academics#college-prep" },
+      { label: "Academic Recovery", href: "/academics#academic-recovery" },
+      { label: "Academic Placement", href: "/academic-placement" },
+    ],
+  },
+  {
+    label: "Athletics",
+    href: "/athletics",
+    children: [
+      { label: "Athletics Overview", href: "/athletics" },
+      { label: "National High School", href: "/athletics#national" },
+      { label: "Regional High School", href: "/athletics#regional" },
+      { label: "Postgraduate Program", href: "/athletics#postgraduate" },
+    ],
+  },
   {
     label: "Admissions",
-    href: "https://veritasclassical.org/admissions/",
+    href: "/get-started",
     children: [
-      { label: "Get Started", href: "/get-started" },
+      { label: "Domestic Students & Apply", href: "/get-started" },
       {
         label: "International Students",
         href: "/international-students",
-        children: [{ label: "International Student Get Started", href: "/get-started-international" }],
+        children: [{ label: "International Student Application", href: "/get-started-international" }],
       },
     ],
   },
-  { label: "Tuition & Financial Information", href: "/tuition" },
-  { label: "About Apex ", href: "/about" },
+  {
+    label: "Student Life",
+    href: "/student-life",
+    children: [
+      { label: "Residential & Campus Life", href: "/student-life" },
+      { label: "The Arts", href: "/the-arts" },
+      { label: "Science", href: "/science" },
+    ],
+  },
+  {
+    label: "Tuition & Scholarships",
+    href: "/tuition",
+    children: [
+      { label: "Tuition & Scholarships", href: "/tuition" },
+      { label: "International Student Cost", href: "/international-student-cost" },
+      { label: "Online Payments", href: "/global-pay" },
+    ],
+  },
+  { label: "Support Apex", href: "/donate" },
   { label: "Contact Us", href: "/contact-us" },
-  { label: "Donate", href: "/donate" },
 ];
 
 export const aboutLinks = [
@@ -208,30 +250,69 @@ export const whyChooseVeritasAlt = [
   },
 ];
 
+export const pathways = [
+  {
+    title: "Academic Excellence",
+    kicker: "College Prep",
+    href: "/academics",
+    body: "Faith-based college preparatory pathways, NCAA eligibility support, individualized academic placement, and academic recovery.",
+  },
+  {
+    title: "National High School",
+    kicker: "Basketball",
+    href: "/athletics#national",
+    body: "Nationally competitive high school basketball schedule built for high-major exposure, elite skill development, and leadership.",
+  },
+  {
+    title: "Regional High School",
+    kicker: "Basketball",
+    href: "/athletics#regional",
+    body: "Competitive regional high school basketball focused on fundamentals, discipline, team culture, and varsity growth.",
+  },
+  {
+    title: "Postgraduate Program",
+    kicker: "Postgrad",
+    href: "/athletics#postgraduate",
+    body: "Structured postgraduate year combining college-level athletic training, academic readiness, and collegiate recruitment preparation.",
+  },
+  {
+    title: "International Students",
+    kicker: "Global",
+    href: "/international-students",
+    body: "International admissions and F-1 visa guidance through an authorized educational partner in a supportive, culturally diverse community.",
+  },
+  {
+    title: "Residential Life",
+    kicker: "Downtown St. Paul",
+    href: "/student-life",
+    body: "Structured residential living, spiritual formation, mentorship, and campus life in the heart of downtown St. Paul, Minnesota.",
+  },
+];
+
 export const pillars = [
   {
-    title: "Think",
-    subtitle: "Clear Thinking",
-    body: "Students learn to reason carefully, write clearly, and communicate with confidence through a classical course of study.",
+    title: "Faith",
+    subtitle: "Spiritual Formation",
+    body: "Rooted in Biblical truth and daily spiritual growth, shaping young people of conviction, character, and integrity.",
+    icon: "menu_book" as const,
+  },
+  {
+    title: "Education",
+    subtitle: "College Preparatory",
+    body: "Rigorous academic pathways, NCAA eligibility guidance, and academic recovery that prepare students for college and beyond.",
     icon: "psychology" as const,
   },
   {
-    title: "Discipline",
-    subtitle: "Athletics",
-    body: "Athletics develop discipline, teamwork, and perseverance as part of a balanced and ordered student life.",
+    title: "Athletics",
+    subtitle: "Elite Development",
+    body: "National High School, Regional High School, and Postgraduate basketball programs built on discipline, teamwork, and competition.",
     icon: "directions_run" as const,
   },
   {
-    title: "Create",
-    subtitle: "The Arts",
-    body: "Students engage in the arts to develop skill, attention, and an appreciation for beauty in both creation and performance.",
+    title: "Purpose",
+    subtitle: "Leadership & Life",
+    body: "Developing responsible leaders and lifelong learners equipped to positively impact their communities and the world.",
     icon: "palette" as const,
-  },
-  {
-    title: "Grow",
-    subtitle: "Growth",
-    body: "Students grow in understanding and maturity through daily practice of faith, responsibility, and virtue.",
-    icon: "menu_book" as const,
   },
 ];
 

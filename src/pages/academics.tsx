@@ -2,153 +2,88 @@ import Typography from "@mui/material/Typography";
 import Box from "@mui/material/Box";
 import List from "@mui/material/List";
 import ListItem from "@mui/material/ListItem";
+import Button from "@mui/material/Button";
+import Stack from "@mui/material/Stack";
+import NextLink from "next/link";
 import PageShell from "@/components/layout/PageShell";
-import ContentImage from "@/components/common/ContentImage";
 import LinkCard from "@/components/sections/LinkCard";
 import { exploreLinks } from "@/data/site";
+import { useInquiry } from "@/components/common/InquiryDialog";
 
 export default function AcademicsPage() {
+  const { openInquiry } = useInquiry();
+
   return (
     <PageShell
-      title="Academics at Apex  - Apex Academy Minnesota"
-      description="Apex Academy Minnesota is a private K-12 school serving Chisago City, MN."
+      title="Academics - Apex Preparatory Academy of Minnesota"
+      description="Faith-based college preparatory academic pathways, NCAA eligibility support, and academic recovery at Apex Preparatory Academy of Minnesota."
       showWhatSetsApart
-      sidebar={<LinkCard title="Explore Apex " links={exploreLinks} />}
+      sidebar={<LinkCard title="Explore Apex" links={exploreLinks} />}
     >
+      <Typography variant="overline" sx={{ display: "block", mb: 1, color: "text.secondary" }}>
+        Faith-Based College Preparatory Education
+      </Typography>
       <Typography variant="h1" sx={{ mb: 2 }}>
-        Academics at Apex 
+        Academic Excellence at Apex
       </Typography>
       <Typography variant="body1" sx={{ mb: 2 }}>
-        At Apex Academy Minnesota, we provide a classical Christian education that develops clear thinking, strong habits, and a well-ordered life.
-      </Typography>
-      <Typography variant="body1" sx={{ mb: 2 }}>
-        Students are taught to read carefully, think logically, and communicate clearly. Through the study of the liberal arts and the pursuit of what is true, good, and beautiful, they grow in both understanding and maturity.
+        At Apex Preparatory Academy of Minnesota, academics are the foundation of every student’s future. Our faith-based college preparatory program develops clear thinking, strong study habits, and personal ownership in a structured environment.
       </Typography>
       <Typography variant="body1" sx={{ mb: 3 }}>
-        Our approach is structured, intentional, and time-tested, equipping students not only for academic success, but for life.
+        Small class sizes and individualized academic placement allow faculty to meet students where they are—challenging high-achieving learners while providing structured support for students who need to strengthen their academic foundation.
       </Typography>
-      <Typography variant="h2" sx={{ mb: 1 }}>
-        Our Approach
-      </Typography>
-      <List>
-        {[
-          "Classical education rooted in the liberal arts",
-          "Instruction grounded in Biblical truth",
-          "Small class sizes that allow for clear and responsive teaching",
-          "Study of Latin and engagement with great works of literature and history",
-          "Consistent expectations for effort, responsibility, and growth",
-        ].map((item) => (
-          <ListItem key={item} sx={{ display: "list-item", listStyleType: "disc", ml: 3, px: 0 }}>
-            {item}
-          </ListItem>
-        ))}
-      </List>
-      <Typography variant="h2" sx={{ mt: 3, mb: 1 }}>
-        The Three Stages of Classical Education
-      </Typography>
-      <List>
-        {["Grammar School (Grades K-5)", "Logic School (Grades 6-8)", "Rhetoric School (Grades 9-12)"].map((item) => (
-          <ListItem key={item} sx={{ display: "list-item", listStyleType: "disc", ml: 3, px: 0 }}>
-            {item}
-          </ListItem>
-        ))}
-      </List>
 
-      <Box id="grammar" sx={{ mt: 4 }}>
-        <Typography variant="h3" sx={{ mb: 1 }}>
-          Grammar School: K-5th Grade
+      <Box id="college-prep" sx={{ mb: 4 }}>
+        <Typography variant="h2" sx={{ mb: 1.5 }}>
+          College Preparation & NCAA Eligibility Support
         </Typography>
         <Typography variant="body1" sx={{ mb: 2 }}>
-          In the early years, students build a strong foundation in language, knowledge, and core academic skills.
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          They learn to read and write well, develop vocabulary, and acquire a broad base of knowledge across subjects.
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 1 }}>
-          Subjects include:
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          Bible, English Language Arts, History, Geography, Math, Science, and Fine Arts
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          Students are also introduced to Latin and begin developing habits of attention, memory, and discipline.
-        </Typography>
-        <ContentImage
-          src="https://veritasclassical.org/wp-content/uploads/2023/01/GrammarSchoolProgram.png"
-          title="Grammar School Program"
-          alt="Grammar School Program"
-        />
-      </Box>
-
-      <Box id="logic" sx={{ mt: 4 }}>
-        <Typography variant="h3" sx={{ mb: 1 }}>
-          Logic School: Grades 6-8
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          As students mature, they begin to ask deeper questions and develop the ability to reason carefully.
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          They learn how to think logically, analyze information, and understand the relationships between ideas.
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 1 }}>
-          Subjects include:
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          English Language Arts, History, Math, Science, Fine Arts, and Latin
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          Instruction focuses on developing clear thinking, sound reasoning, and intellectual responsibility.
-        </Typography>
-        <ContentImage
-          src="https://veritasclassical.org/wp-content/uploads/2021/02/LogicProgram-copy-1.png"
-          title="Logic Program"
-          alt="Logic Program"
-        />
-      </Box>
-
-      <Box id="rhetoric" sx={{ mt: 4 }}>
-        <Typography variant="h3" sx={{ mb: 1 }}>
-          Rhetoric School: Grades 9-12
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          In the upper grades, students learn to communicate clearly and persuasively.
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          They engage in thoughtful discussion, formal writing, and public speaking, developing the ability to articulate and defend their ideas.
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 1 }}>
-          Subjects include:
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          Rhetoric, Logic, Advanced Math, Science, History, Fine Arts, Theology, and Apologetics
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 2 }}>
-          Students complete significant research and writing projects, culminating in a senior thesis.
-        </Typography>
-        <Typography variant="h1" sx={{ mt: 3, mb: 1 }}>
-          What This Leads To
-        </Typography>
-        <Typography variant="body1" sx={{ mb: 1 }}>
-          Students who graduate from Apex Academy Minnesota are able to:
+          Every high school and postgraduate student receives dedicated guidance on course selection, transcript planning, college applications, and NCAA Eligibility Center requirements.
         </Typography>
         <List>
           {[
-            "Think clearly and reason well",
-            "Communicate effectively in speech and writing",
-            "Take responsibility for their work and decisions",
-            "Live with purpose, discipline, and conviction",
+            "College-preparatory core curriculum aligned with university admissions standards",
+            "Dedicated NCAA eligibility tracking and core-course advising for student-athletes",
+            "SAT/ACT preparation, college counseling, and scholarship readiness",
+            "Structured study halls integrated with athletic training schedules",
+            "Academic partnerships supporting dual-credit and postgraduate coursework",
           ].map((item) => (
             <ListItem key={item} sx={{ display: "list-item", listStyleType: "disc", ml: 3, px: 0 }}>
               {item}
             </ListItem>
           ))}
         </List>
-        <ContentImage
-          src="https://veritasclassical.org/wp-content/uploads/2021/02/RhetoricProgram.png"
-          title="Rhetoric Program"
-          alt="Rhetoric Program"
-        />
       </Box>
+
+      <Box id="academic-recovery" sx={{ mb: 4 }}>
+        <Typography variant="h2" sx={{ mb: 1.5 }}>
+          Academic Pathways & Academic Recovery
+        </Typography>
+        <Typography variant="body1" sx={{ mb: 2 }}>
+          We recognize that students arrive at Apex from diverse academic backgrounds—including domestic transfers and international students. Our academic pathways are built to help every student succeed:
+        </Typography>
+        <List>
+          {[
+            "High School College Preparatory Track (Grades 9–12)",
+            "Postgraduate Academic Readiness & College Transition Track",
+            "Academic Recovery & Credit Strengthening with individualized faculty accountability",
+            "International Student English & Academic Support",
+          ].map((item) => (
+            <ListItem key={item} sx={{ display: "list-item", listStyleType: "disc", ml: 3, px: 0 }}>
+              {item}
+            </ListItem>
+          ))}
+        </List>
+      </Box>
+
+      <Stack direction="row" spacing={2} sx={{ flexWrap: "wrap", rowGap: 1.5 }}>
+        <Button component={NextLink} href="/get-started" variant="contained" color="primary">
+          Apply Now
+        </Button>
+        <Button variant="outlined" onClick={openInquiry}>
+          Request Academic Info
+        </Button>
+      </Stack>
     </PageShell>
   );
 }

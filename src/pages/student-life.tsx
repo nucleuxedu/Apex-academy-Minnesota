@@ -1,170 +1,81 @@
 import Typography from "@mui/material/Typography";
-import Grid from "@mui/material/Grid";
 import List from "@mui/material/List";
 import ListItem from "@mui/material/ListItem";
+import Button from "@mui/material/Button";
+import Stack from "@mui/material/Stack";
+import NextLink from "next/link";
 import PageShell from "@/components/layout/PageShell";
-import ContentImage from "@/components/common/ContentImage";
 import Attractions from "@/components/sections/Attractions";
-
-const gallery = [
-  { src: "https://veritasclassical.org/wp-content/uploads/2026/03/Structured-2.png", title: "Graduation" },
-  { src: "https://veritasclassical.org/wp-content/uploads/2026/03/Student-Life-Side-Bar-2.png", title: "Lily" },
-  { src: "https://veritasclassical.org/wp-content/uploads/2026/03/Random.png", title: "Random" },
-  { src: "https://veritasclassical.org/wp-content/uploads/2026/03/Celebration.png", title: "Celebration" },
-  { src: "https://veritasclassical.org/wp-content/uploads/2026/03/Dorm-Life.png", title: "Dorm Life" },
-  { src: "https://veritasclassical.org/wp-content/uploads/2026/03/Student-Life-Side-Bar-3.png", title: "Student Life 3" },
-  { src: "https://veritasclassical.org/wp-content/uploads/2026/03/CandyStore.png", title: "Candy Store" },
-  { src: "https://veritasclassical.org/wp-content/uploads/2026/03/Winter-Life.png", title: "Winter Life" },
-];
+import { useInquiry } from "@/components/common/InquiryDialog";
 
 export default function StudentLifePage() {
+  const { openInquiry } = useInquiry();
+
   return (
     <PageShell
-      title="Student Life - Apex Academy Minnesota"
-      description="Life at Apex Academy Minnesota is shaped by structure, responsibility, and meaningful relationships."
+      title="Student Life - Apex Preparatory Academy of Minnesota"
+      description="Residential housing, downtown St. Paul campus life, spiritual development, and international student support at Apex Preparatory Academy of Minnesota."
       showWhatSetsApart={false}
       showTestimonials={false}
+      below={<Attractions />}
     >
+      <Typography variant="overline" sx={{ display: "block", mb: 1, color: "text.secondary" }}>
+        Downtown St. Paul, Minnesota
+      </Typography>
       <Typography variant="h1" sx={{ mb: 2 }}>
-        Student Life at Apex 
+        Student Life at Apex
       </Typography>
       <Typography variant="body1" sx={{ mb: 2 }}>
-        Life at Apex Academy Minnesota is shaped by structure, responsibility, and meaningful relationships.
-      </Typography>
-      <Typography variant="body1" sx={{ mb: 2 }}>
-        Students live within a consistent daily rhythm that supports both academic growth and personal development. Expectations are clear, routines are steady, and students are guided to take ownership of their time, their work, and their conduct.
+        Life at Apex Preparatory Academy of Minnesota is shaped by structure, responsibility, spiritual growth, and meaningful community. Located in downtown St. Paul, our campus brings together domestic and international students in a supportive, culturally diverse environment.
       </Typography>
       <Typography variant="body1" sx={{ mb: 3 }}>
-        This environment helps students develop habits of discipline, attention, and responsibility that extend beyond the classroom.
+        Students live within a consistent daily rhythm that balances academic excellence, athletic training, spiritual development, and personal accountability.
       </Typography>
 
       <Typography variant="h2" sx={{ mb: 1 }}>
-        A Structured and Supportive Environment
+        Residential Housing & Boarding Life
       </Typography>
-      <Typography variant="body1" sx={{ mb: 1 }}>
-        Students benefit from a setting where expectations are consistent and clearly communicated.
+      <Typography variant="body1" sx={{ mb: 2 }}>
+        Apex offers a structured residential living program for domestic and international students. Residential life extends the same expectations of discipline, respect, and personal ownership from the classroom and court into daily living.
       </Typography>
-      <List>
+      <List sx={{ mb: 3 }}>
         {[
-          "Daily routines that support focus and stability",
-          "Guidance in time management and personal responsibility",
-          "Faculty and staff who know students and provide both support and accountability",
+          "Safe, supervised residential housing with on-site staff and mentorship",
+          "Consistent daily routines supporting study hall, rest, and training",
+          "Shared community spaces, dining access, and recreation",
+          "Guidance in time management, independent living, and personal responsibility",
         ].map((item) => (
           <ListItem key={item} sx={{ display: "list-item", listStyleType: "disc", ml: 3, px: 0 }}>
             {item}
           </ListItem>
         ))}
       </List>
+
+      <Typography variant="h2" sx={{ mb: 1 }}>
+        Spiritual Development & Leadership
+      </Typography>
       <Typography variant="body1" sx={{ mb: 3 }}>
-        This structure allows students to grow in independence while remaining within a supportive and well-ordered community.
+        As a faith-based college preparatory institution, spiritual formation is woven throughout campus life. Through chapel, small-group mentorship, community service, and daily accountability, students are encouraged to grow in character, humility, and purpose.
       </Typography>
 
       <Typography variant="h2" sx={{ mb: 1 }}>
-        Residential Life (Boarding Option)
+        International Student Support
       </Typography>
-      <Typography variant="body1" sx={{ mb: 2 }}>
-        Apex Academy Minnesota offers an optional residential program for both domestic and international students who desire a structured living environment.
-      </Typography>
-      <Typography variant="body1" sx={{ mb: 1 }}>
-        Residential life extends the same principles found in the classroom into daily living.
-      </Typography>
-      <Typography variant="body1">Students are guided in:</Typography>
-      <List>
-        {["Establishing consistent routines", "Managing responsibilities", "Developing strong study habits", "Living respectfully within a community"].map((item) => (
-          <ListItem key={item} sx={{ display: "list-item", listStyleType: "disc", ml: 3, px: 0 }}>
-            {item}
-          </ListItem>
-        ))}
-      </List>
-      <Typography variant="body1" sx={{ mb: 2 }}>
-        On-site staff provide supervision, guidance, and support, helping students grow in maturity and independence.
-      </Typography>
-      <ContentImage src="https://veritasclassical.org/wp-content/uploads/2026/03/Student-Life-1024x256.png" alt="Student Life" sx={{ mb: 3 }} />
-
-      <Typography variant="h2" sx={{ mb: 1 }}>
-        Dormitory and Campus Life
-      </Typography>
-      <Typography variant="body1" sx={{ mb: 2 }}>
-        Students live in a safe and well-maintained environment designed to support both study and community.
-      </Typography>
-      <Typography variant="h3" sx={{ mb: 1 }}>
-        Dormitory Features
-      </Typography>
-      <List>
-        {[
-          "Secure, gender-specific wings",
-          "Controlled access to entrances and rooms",
-          "Shared living spaces and student lounges",
-          "Laundry facilities and dining access",
-          "Indoor and outdoor recreation opportunities",
-        ].map((item) => (
-          <ListItem key={item} sx={{ display: "list-item", listStyleType: "disc", ml: 3, px: 0 }}>
-            {item}
-          </ListItem>
-        ))}
-      </List>
-      <Typography variant="h3" sx={{ mb: 1 }}>
-        Student Rooms
-      </Typography>
-      <List>
-        {[
-          "Two- to four-person accommodations",
-          "Furnished with a bed, desk, chair, closet, and storage",
-          "Basic essentials provided, including bedding and a dresser",
-        ].map((item) => (
-          <ListItem key={item} sx={{ display: "list-item", listStyleType: "disc", ml: 3, px: 0 }}>
-            {item}
-          </ListItem>
-        ))}
-      </List>
-
-      <Typography variant="h2" sx={{ mt: 3, mb: 1 }}>
-        Daily Life Beyond the Classroom
-      </Typography>
-      <Typography variant="body1" sx={{ mb: 2 }}>
-        Student life at Apex  extends beyond academics.
-      </Typography>
-      <Typography variant="body1" sx={{ mb: 1 }}>
-        Students have opportunities to build friendships, participate in activities, and enjoy the surrounding community in appropriate and structured ways.
-      </Typography>
-      <Typography variant="body1">The campus is located near:</Typography>
-      <List>
-        {["Grocery stores and local shops", "A public library", "Lakes and outdoor recreation", "Walking and biking trails"].map((item) => (
-          <ListItem key={item} sx={{ display: "list-item", listStyleType: "disc", ml: 3, px: 0 }}>
-            {item}
-          </ListItem>
-        ))}
-      </List>
       <Typography variant="body1" sx={{ mb: 3 }}>
-        Students also participate in organized outings and local events.
+        International students are welcomed into a close-knit community with dedicated academic advising, cultural integration support, and F-1 visa guidance through our authorized educational partner.
       </Typography>
 
-      <Typography variant="h2" sx={{ mb: 1 }}>
-        Communication and Oversight
-      </Typography>
-      <Typography variant="body1" sx={{ mb: 1 }}>
-        We maintain clear communication with families and provide appropriate supervision for all students.
-      </Typography>
-      <List>
-        {[
-          "Activities are monitored in alignment with family expectations",
-          "Regular communication keeps parents informed",
-          "Students are guided in making responsible decisions in both structured and unstructured time",
-        ].map((item) => (
-          <ListItem key={item} sx={{ display: "list-item", listStyleType: "disc", ml: 3, px: 0 }}>
-            {item}
-          </ListItem>
-        ))}
-      </List>
-
-      <Grid container spacing={2} sx={{ my: 3 }}>
-        {gallery.map((img) => (
-          <Grid key={img.src} size={{ xs: 12, sm: 6, md: 3 }}>
-            <ContentImage src={img.src} title={img.title} alt={img.title} />
-          </Grid>
-        ))}
-      </Grid>
-      <Attractions />
+      <Stack direction="row" spacing={2} sx={{ flexWrap: "wrap", rowGap: 1.5 }}>
+        <Button component={NextLink} href="/get-started" variant="contained" color="primary">
+          Apply Now
+        </Button>
+        <Button component={NextLink} href="/international-students" variant="outlined">
+          International Students
+        </Button>
+        <Button variant="text" onClick={openInquiry}>
+          Schedule a Campus Tour
+        </Button>
+      </Stack>
     </PageShell>
   );
 }
