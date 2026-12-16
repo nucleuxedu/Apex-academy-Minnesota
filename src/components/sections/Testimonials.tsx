@@ -8,7 +8,7 @@ import { colors } from "@/theme/theme";
 
 export default function Testimonials() {
   return (
-    <Section bg={colors.ink} color="#f4efe6">
+    <Section bg={colors.ink} color="#e8f4fc">
       <SectionHeading kicker="Voices" light>
         What Everyone Is Saying About Apex 
       </SectionHeading>
@@ -19,14 +19,14 @@ export default function Testimonials() {
               sx={{
                 height: "100%",
                 p: 3,
-                border: "1px solid rgba(196,162,101,0.35)",
-                bgcolor: "rgba(252,250,245,0.04)",
+                border: "1px solid rgba(0,184,248,0.35)",
+                bgcolor: "rgba(232,244,252,0.04)",
               }}
             >
               <Typography sx={{ color: "secondary.main", fontSize: "2.4rem", lineHeight: 1, mb: 1, fontFamily: "Georgia, serif" }}>
                 “
               </Typography>
-              <Typography variant="body1" component="blockquote" sx={{ m: 0, fontStyle: "italic", color: "#f4efe6" }}>
+              <Typography variant="body1" component="blockquote" sx={{ m: 0, fontStyle: "italic", color: "#e8f4fc" }}>
                 {quote}
               </Typography>
             </Box>

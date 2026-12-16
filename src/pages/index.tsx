@@ -81,7 +81,7 @@ export default function HomePage() {
             position: "absolute",
             inset: 0,
             background:
-              "linear-gradient(180deg, rgba(10,10,10,0.35) 0%, rgba(10,10,10,0.55) 45%, rgba(10,10,10,0.92) 100%)",
+              "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(7,17,31,0.55) 45%, rgba(0,0,0,0.92) 100%)",
           }}
         />
         <Container maxWidth="xl" sx={{ position: "relative", pb: { xs: 7, md: 10 }, pt: 8 }}>
@@ -93,7 +93,7 @@ export default function HomePage() {
             <Typography
               variant="h1"
               sx={{
-                color: "#f4f5f7",
+                color: "#e8f4fc",
                 mb: 2.5,
                 fontSize: { xs: "2.25rem", md: "3.85rem" },
                 fontWeight: 500,
@@ -122,7 +122,7 @@ export default function HomePage() {
                 href="/about"
                 variant="outlined"
                 size="large"
-                sx={{ color: "#f4f5f7", borderColor: "secondary.main", "&:hover": { borderColor: "#ffffff", bgcolor: "rgba(197,201,209,0.14)" } }}
+                sx={{ color: "#e8f4fc", borderColor: "secondary.main", "&:hover": { borderColor: "#ffffff", bgcolor: "rgba(0,184,248,0.14)" } }}
               >
                 Explore Apex
               </Button>
@@ -139,20 +139,20 @@ export default function HomePage() {
         </Container>
       </Box>
 
-      <Box sx={{ bgcolor: colors.ink, color: "#f4f5f7", py: { xs: 5, md: 7 }, borderTop: "1px solid", borderColor: "secondary.main" }}>
+      <Box sx={{ bgcolor: colors.ink, color: "#e8f4fc", py: { xs: 5, md: 7 }, borderTop: "1px solid", borderColor: "secondary.main" }}>
         <Container maxWidth="xl">
           <Grid container spacing={4} sx={{ alignItems: "center" }}>
             <Grid size={{ xs: 12, md: 9 }}>
               <Typography variant="overline" sx={{ display: "block", mb: 1.25, color: "secondary.main" }}>
                 Apex Preparatory Academy of Minnesota · Downtown St. Paul
               </Typography>
-              <Typography variant="h2" sx={{ color: "#f4f5f7", fontSize: { xs: "1.35rem", md: "1.75rem" }, fontWeight: 400, mb: 2 }}>
+              <Typography variant="h2" sx={{ color: "#e8f4fc", fontSize: { xs: "1.35rem", md: "1.75rem" }, fontWeight: 400, mb: 2 }}>
                 Apex Preparatory Academy of Minnesota is a faith-based college preparatory institution committed to developing the whole student through academic excellence, elite athletic development, spiritual formation, and leadership.
               </Typography>
-              <Typography variant="body1" sx={{ color: "rgba(232,234,238,0.8)", mb: 1.5 }}>
+              <Typography variant="body1" sx={{ color: "rgba(232,244,252,0.82)", mb: 1.5 }}>
                 Located in downtown St. Paul, Minnesota, Apex provides domestic and international students with opportunities to pursue their academic and athletic goals in a structured, supportive, and culturally diverse environment.
               </Typography>
-              <Typography variant="body1" sx={{ color: "rgba(232,234,238,0.8)" }}>
+              <Typography variant="body1" sx={{ color: "rgba(232,244,252,0.82)" }}>
                 Our mission extends beyond preparing students for college and competitive athletics. We prepare young people to become responsible leaders, lifelong learners, and individuals of purpose who positively impact their communities and the world.
               </Typography>
             </Grid>
@@ -208,10 +208,10 @@ export default function HomePage() {
       <Box
         sx={{
           bgcolor: colors.ink,
-          color: "#f4f5f7",
+          color: "#e8f4fc",
           py: { xs: 6, md: 8 },
           borderTop: "1px solid",
-          borderColor: "rgba(197,201,209,0.22)",
+          borderColor: "rgba(0,184,248,0.28)",
           textAlign: "center",
         }}
       >
@@ -220,7 +220,7 @@ export default function HomePage() {
             Downtown St. Paul, Minnesota
           </Typography>
           <Box sx={{ width: 56, height: 2, bgcolor: "secondary.main", mx: "auto", mb: 2.5 }} />
-          <Typography variant="h2" sx={{ color: "#f4f5f7", mb: 1.5 }}>
+          <Typography variant="h2" sx={{ color: "#e8f4fc", mb: 1.5 }}>
             More Than an Athlete. More Than a Student.
           </Typography>
           <Typography variant="h3" sx={{ color: "secondary.main", fontWeight: 400, mb: 3 }}>
@@ -231,25 +231,25 @@ export default function HomePage() {
             spacing={2.5}
             sx={{ justifyContent: "center", flexWrap: "wrap", rowGap: 1 }}
           >
-            <SiteLink href="/get-started" sx={{ color: "#f4f5f7" }}>
+            <SiteLink href="/get-started" sx={{ color: "#e8f4fc" }}>
               Admissions
             </SiteLink>
             <Typography component="span" sx={{ color: "secondary.main" }}>
               |
             </Typography>
-            <SiteLink href="/athletics" sx={{ color: "#f4f5f7" }}>
+            <SiteLink href="/athletics" sx={{ color: "#e8f4fc" }}>
               Athletics
             </SiteLink>
             <Typography component="span" sx={{ color: "secondary.main" }}>
               |
             </Typography>
-            <SiteLink href="/academics" sx={{ color: "#f4f5f7" }}>
+            <SiteLink href="/academics" sx={{ color: "#e8f4fc" }}>
               Academics
             </SiteLink>
             <Typography component="span" sx={{ color: "secondary.main" }}>
               |
             </Typography>
-            <SiteLink href="/donate" sx={{ color: "#f4f5f7" }}>
+            <SiteLink href="/donate" sx={{ color: "#e8f4fc" }}>
               Giving
             </SiteLink>
           </Stack>

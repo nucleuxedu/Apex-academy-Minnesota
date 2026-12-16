@@ -32,10 +32,10 @@ export default function Attractions({ title = "Life Beyond the Classroom", useAl
                   position: "absolute",
                   inset: "auto 0 0 0",
                   p: 2,
-                  background: "linear-gradient(transparent, rgba(23,20,17,0.88))",
+                  background: "linear-gradient(transparent, rgba(0,0,0,0.88))",
                 }}
               >
-                <Typography variant="h4" sx={{ color: "#fbf6ee" }}>
+                <Typography variant="h4" sx={{ color: "#e8f4fc" }}>
                   {useAltLabels && item.altTitle ? item.altTitle : item.title}
                 </Typography>
                 <Typography variant="body2" sx={{ color: "secondary.main" }}>

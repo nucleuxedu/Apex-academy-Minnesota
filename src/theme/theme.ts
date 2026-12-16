@@ -13,20 +13,21 @@ export const cinzel = Cinzel({
   display: "swap",
 });
 
-const black = "#0a0a0a";
-const ink = "#0b0b0d";
-const silver = "#c5c9d1";
-const platinum = "#666B75";
-const muted = "#6a6f78";
-const frost = "#f3f4f6";
+const black = "#000000";
+const ink = "#07111f";
+const navy = "#163160";
+const cyan = "#00b8f8";
+const ice = "#e8f4fc";
+const muted = "#4a6280";
+const frost = "#f3f7fb";
 const paper = "#ffffff";
-const bone = "#d5d8de";
-const navy = "#121316";
+const bone = "#c9d7e8";
+const wordmark = "#2b3f7a";
 
 const theme = createTheme({
   palette: {
-    primary: { main: black, contrastText: platinum },
-    secondary: { main: silver, contrastText: black },
+    primary: { main: navy, contrastText: ice },
+    secondary: { main: cyan, contrastText: navy },
     background: { default: frost, paper },
     text: { primary: ink, secondary: muted },
     divider: bone,
@@ -39,7 +40,7 @@ const theme = createTheme({
       fontSize: "clamp(2.1rem, 4vw, 3.2rem)",
       lineHeight: 1.12,
       letterSpacing: "0.04em",
-      color: black,
+      color: navy,
     },
     h2: {
       fontFamily: cinzel.style.fontFamily,
@@ -47,7 +48,7 @@ const theme = createTheme({
       fontSize: "clamp(1.55rem, 2.5vw, 2.2rem)",
       lineHeight: 1.22,
       letterSpacing: "0.03em",
-      color: black,
+      color: navy,
     },
     h3: {
       fontFamily: cinzel.style.fontFamily,
@@ -63,7 +64,7 @@ const theme = createTheme({
       fontSize: "1.22rem",
       lineHeight: 1.35,
       letterSpacing: "0.02em",
-      color: black,
+      color: navy,
     },
     overline: {
       fontFamily: cinzel.style.fontFamily,
@@ -71,7 +72,7 @@ const theme = createTheme({
       fontSize: "0.7rem",
       letterSpacing: "0.28em",
       textTransform: "uppercase",
-      color: silver,
+      color: navy,
     },
     body1: { fontSize: "1.05rem", lineHeight: 1.8, color: ink },
     body2: { fontSize: "0.95rem", lineHeight: 1.7, color: muted },
@@ -93,12 +94,12 @@ const theme = createTheme({
         },
         contained: {
           boxShadow: "none",
-          "&:hover": { boxShadow: "none", backgroundColor: "#1c1c1e" },
+          "&:hover": { boxShadow: "none" },
         },
         outlined: {
-          borderColor: silver,
-          color: black,
-          "&:hover": { borderColor: black, backgroundColor: "rgba(197,201,209,0.16)" },
+          borderColor: navy,
+          color: navy,
+          "&:hover": { borderColor: cyan, backgroundColor: "rgba(0,184,248,0.1)" },
         },
       },
     },
@@ -112,14 +113,14 @@ const theme = createTheme({
           transition: "transform 0.35s ease, border-color 0.35s ease",
           "&:hover": {
             transform: "translateY(-6px)",
-            borderColor: silver,
+            borderColor: cyan,
           },
         },
       },
     },
     MuiLink: {
       styleOverrides: {
-        root: { color: black, fontWeight: 700, textUnderlineOffset: 3 },
+        root: { color: navy, fontWeight: 700, textUnderlineOffset: 3 },
       },
     },
     MuiAppBar: {
@@ -130,9 +131,9 @@ const theme = createTheme({
         body: {
           backgroundColor: frost,
           backgroundImage:
-            "radial-gradient(ellipse at top, rgba(197,201,209,0.28), transparent 55%), linear-gradient(180deg, #f7f8fa 0%, #f3f4f6 100%)",
+            "radial-gradient(ellipse at top, rgba(0,184,248,0.12), transparent 55%), linear-gradient(180deg, #f7fbfe 0%, #f3f7fb 100%)",
         },
-        a: { color: black },
+        a: { color: navy },
         img: { maxWidth: "100%", height: "auto" },
         blockquote: { margin: 0 },
       },
@@ -142,10 +143,10 @@ const theme = createTheme({
 
 export default theme;
 export const colors = {
-  burgundy: black,
-  oxblood: black,
-  gold: silver,
-  ink,
+  burgundy: navy,
+  oxblood: navy,
+  gold: cyan,
+  ink: black,
   muted,
   cream: frost,
   parchment: frost,
@@ -153,6 +154,9 @@ export const colors = {
   bone,
   navy,
   black,
-  silver,
-  platinum,
+  silver: cyan,
+  platinum: ice,
+  cyan,
+  ice,
+  wordmark,
 };

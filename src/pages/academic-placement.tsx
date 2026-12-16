@@ -8,7 +8,7 @@ import { distinctivesLinks, whatSetsApart } from "@/data/site";
 
 const distinctive = whatSetsApart.find((item) => item.href === "/academic-placement") ?? {
   title: "Academic Placement",
-  image: "https://veritasclassical.org/wp-content/uploads/2024/09/Academic-Acceleration.png",
+  image: "/images/academic-placement.png",
   imageTitle: "Academic Acceleration",
 };
 const whoItHelps = [

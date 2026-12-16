@@ -25,7 +25,7 @@ export default function Footer() {
       <Box
         sx={{
           bgcolor: colors.ink,
-          color: "#f4efe6",
+          color: colors.platinum,
           pt: { xs: 6, md: 8 },
           pb: { xs: 5, md: 6 },
           borderTop: "3px solid",
@@ -48,12 +48,12 @@ export default function Footer() {
                   src={site.logo.src}
                   srcSet={`${site.logo.src} 1x, ${site.logo.retina} 2x`}
                   alt={site.logo.alt}
-                  sx={{ height: 52, width: "auto" }}
+                  sx={{ height: { xs: 132, md: 156 }, width: "auto" }}
                 />
               </Box>
               <Typography
                 variant="h3"
-                sx={{ color: "#fbf6ee", fontStyle: "italic", fontWeight: 400, mb: 2, fontSize: "1.35rem" }}
+                sx={{ color: colors.platinum, fontStyle: "italic", fontWeight: 400, mb: 2, fontSize: "1.35rem" }}
               >
                 {site.tagline}
               </Typography>
@@ -72,7 +72,7 @@ export default function Footer() {
             </Grid>
 
             <Grid size={{ xs: 12, sm: 6, md: 3 }}>
-              <Typography variant="overline" sx={{ display: "block", mb: 2 }}>
+              <Typography variant="overline" sx={{ display: "block", mb: 2, color: "secondary.main" }}>
                 CONTACT US
               </Typography>
               <Stack spacing={2}>
@@ -85,10 +85,10 @@ export default function Footer() {
                       borderColor: "secondary.main",
                     }}
                   >
-                    <Typography variant="body2" sx={{ color: "#fbf6ee", fontWeight: 700, mb: 0.25 }}>
+                    <Typography variant="body2" sx={{ color: colors.platinum, fontWeight: 700, mb: 0.25 }}>
                       {loc.title}
                     </Typography>
-                    <Typography variant="body2" sx={{ color: "rgba(244,239,230,0.78)" }}>
+                    <Typography variant="body2" sx={{ color: "rgba(232,244,252,0.78)" }}>
                       {loc.lines[0]}
                       <br />
                       {loc.lines[1]}
@@ -97,19 +97,19 @@ export default function Footer() {
                 ))}
                 <Box sx={{ display: "flex", gap: 1.25, alignItems: "center" }}>
                   <PhoneIcon sx={{ color: "secondary.main", fontSize: 18 }} />
-                  <SiteLink href={`tel:${site.phoneTel}`} sx={{ color: "#f4efe6" }}>
+                  <SiteLink href={`tel:${site.phoneTel}`} sx={{ color: colors.platinum }}>
                     {site.phoneDisplay}
                   </SiteLink>
                 </Box>
                 <Box sx={{ display: "flex", gap: 1.25, alignItems: "center" }}>
                   <EmailIcon sx={{ color: "secondary.main", fontSize: 18 }} />
-                  <SiteLink href={`mailto:${site.email}`} sx={{ color: "#f4efe6" }}>
+                  <SiteLink href={`mailto:${site.email}`} sx={{ color: colors.platinum }}>
                     {site.email}
                   </SiteLink>
                 </Box>
                 <Box sx={{ display: "flex", gap: 1.25, alignItems: "flex-start" }}>
                   <AccessTimeIcon sx={{ mt: 0.25, color: "secondary.main", fontSize: 18 }} />
-                  <Typography variant="body2" sx={{ color: "rgba(244,239,230,0.8)" }}>
+                  <Typography variant="body2" sx={{ color: "rgba(232,244,252,0.8)" }}>
                     {site.hours}
                   </Typography>
                 </Box>
@@ -118,7 +118,7 @@ export default function Footer() {
 
 
             <Grid size={{ xs: 12, md: 2 }}>
-              <Typography variant="overline" sx={{ display: "block", mb: 2 }}>
+              <Typography variant="overline" sx={{ display: "block", mb: 2, color: "secondary.main" }}>
                 LET’S CONNECT
               </Typography>
               <Stack direction="row" sx={{ gap: 1, flexWrap: "wrap" }}>
@@ -135,7 +135,7 @@ export default function Footer() {
                       borderRadius: 0,
                       width: 42,
                       height: 42,
-                      "&:hover": { bgcolor: "#dfe3ea" },
+                      "&:hover": { bgcolor: "#33c6fa" },
                     }}
                   >
                     {item.label === "Facebook" ? <FacebookIcon /> : item.label === "Instagram" ? <InstagramIcon /> : <EmailIcon />}
@@ -149,11 +149,11 @@ export default function Footer() {
 
       <Box
         sx={{
-          bgcolor: "#050505",
-          color: "rgba(232,234,238,0.72)",
+          bgcolor: "#02060c",
+          color: "rgba(232,244,252,0.78)",
           py: 2.25,
           borderTop: "1px solid",
-          borderColor: "rgba(197,201,209,0.22)",
+          borderColor: "rgba(0,184,248,0.28)",
         }}
       >
         <Container maxWidth="xl">

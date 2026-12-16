@@ -30,7 +30,7 @@ export default function WhatSetsApart() {
                     top: 12,
                     left: 12,
                     bgcolor: "secondary.main",
-                    color: "text.primary",
+                    color: "secondary.contrastText",
                     px: 1,
                     py: 0.25,
                     fontSize: "0.7rem",

@@ -100,23 +100,30 @@ export default function Header() {
         </Container>
       </Box> */}
 
-      <AppBar position="static" elevation={0} sx={{ bgcolor: colors.ink, color: colors.platinum, borderBottom: "1px solid", borderColor: "rgba(197,201,209,0.22)" }}>
+      <AppBar position="static" elevation={0} sx={{ bgcolor: colors.ink, color: colors.platinum, borderBottom: "1px solid", borderColor: "rgba(0,184,248,0.35)" }}>
         <Toolbar
           sx={{
-            minHeight: { xs: 84, md: 104 },
+            minHeight: { xs: 84, md: 96 },
             px: { xs: 2, md: 3 },
             gap: 2,
             justifyContent: "space-between",
           }}
         >
-          <Box component={NextLink} href="/" sx={{ display: "flex", alignItems: "center", flexShrink: 0 }}>
+          <Box component={NextLink} href="/" sx={{ display: "flex", alignItems: "center", gap: 1.25, flexShrink: 0, textDecoration: "none" }}>
             <Box
               component="img"
-              src={site.logo.src}
-              srcSet={`${site.logo.src} 1x, ${site.logo.retina} 2x`}
+              src={site.logo.mark}
               alt={site.logo.alt}
-              sx={{ height: { xs: 64, md: 84 }, width: "auto" }}
+              sx={{ height: { xs: 52, md: 64 }, width: "auto" }}
             />
+            <Box sx={{ display: { xs: "none", xl: "block" } }}>
+              <Box component="span" sx={{ display: "block", color: colors.platinum, fontFamily: "inherit", fontWeight: 700, letterSpacing: "0.04em", fontSize: { sm: "0.95rem", md: "1.05rem" }, lineHeight: 1.15 }}>
+                Apex Prep Academy
+              </Box>
+              <Box component="span" sx={{ display: "block", color: "secondary.main", fontSize: "0.72rem", letterSpacing: "0.08em", mt: 0.35 }}>
+                Your future. Our mission.
+              </Box>
+            </Box>
           </Box>
           <Box sx={{ display: { xs: "none", lg: "flex" }, alignItems: "center", gap: 0.25, flexWrap: "wrap", justifyContent: "flex-end" }}>
             {mainNav.map((item) => {
@@ -139,14 +146,14 @@ export default function Header() {
                     color: isDonate ? colors.ink : active ? "secondary.main" : colors.platinum,
                     bgcolor: isDonate ? "secondary.main" : "transparent",
                     fontWeight: active || isDonate ? 700 : 600,
-                    fontSize: "0.78rem",
-                    letterSpacing: "0.08em",
-                    px: 1.4,
+                    fontSize: { lg: "0.72rem", xl: "0.78rem" },
+                    letterSpacing: "0.06em",
+                    px: { lg: 0.9, xl: 1.3 },
                     minWidth: 0,
                     borderBottom: active && !isDonate ? "2px solid" : "2px solid transparent",
                     borderColor: active && !isDonate ? "secondary.main" : "transparent",
                     borderRadius: 0,
-                    "&:hover": { bgcolor: isDonate ? "#dfe3ea" : "rgba(197,201,209,0.12)" },
+                    "&:hover": { bgcolor: isDonate ? "#33c6fa" : "rgba(0,184,248,0.14)" },
                   }}
                 >
                   {item.label}
@@ -189,9 +196,9 @@ export default function Header() {
             sx: {
               width: 320,
               bgcolor: colors.ink,
-              color: "secondary.main",
+              color: colors.platinum,
               "& .MuiListItemText-primary": {
-                color: "secondary.main",
+                color: colors.platinum,
                 fontWeight: 600,
               },
               "& .MuiListItemText-secondary": {

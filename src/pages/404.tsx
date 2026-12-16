@@ -33,7 +33,7 @@ function NotFoundPage() {
               component="img"
               src={site.logo.src}
               alt={site.logo.alt}
-              sx={{ height: { xs: 72, md: 96 }, width: "auto" }}
+              sx={{ height: { xs: 148, md: 188 }, width: "auto" }}
             />
           </Box>
           <Typography
@@ -45,7 +45,7 @@ function NotFoundPage() {
           <Typography
             variant="h1"
             sx={{
-              color: "#f4f5f7",
+              color: "#e8f4fc",
               letterSpacing: "0.18em",
               mb: 2,
               fontSize: { xs: "4.5rem", md: "6.5rem" },
@@ -54,10 +54,10 @@ function NotFoundPage() {
             404
           </Typography>
           <Box sx={{ width: 56, height: 2, bgcolor: "secondary.main", mx: "auto", mb: 3 }} />
-          <Typography variant="h2" sx={{ color: "#f4f5f7", mb: 2, fontSize: { xs: "1.4rem", md: "1.75rem" } }}>
+          <Typography variant="h2" sx={{ color: "#e8f4fc", mb: 2, fontSize: { xs: "1.4rem", md: "1.75rem" } }}>
             This page could not be found
           </Typography>
-          <Typography variant="body1" sx={{ color: "rgba(232,234,238,0.72)", mb: 4 }}>
+          <Typography variant="body1" sx={{ color: "rgba(232,244,252,0.78)", mb: 4 }}>
             The page you requested is not available. Return home or contact Apex Academy Minnesota and we will help you find the right place.
           </Typography>
           <Box sx={{ display: "flex", gap: 1.5, justifyContent: "center", flexWrap: "wrap" }}>

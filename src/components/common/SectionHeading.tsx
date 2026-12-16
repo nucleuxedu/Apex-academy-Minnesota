@@ -15,7 +15,7 @@ export default function SectionHeading({ kicker, children, align = "center", lig
       {kicker ? (
         <Typography
           variant="overline"
-          sx={{ display: "block", mb: 1.25, color: "secondary.main" }}
+          sx={{ display: "block", mb: 1.25, color: light ? "secondary.main" : "primary.main" }}
         >
           {kicker}
         </Typography>
@@ -29,7 +29,7 @@ export default function SectionHeading({ kicker, children, align = "center", lig
           mx: align === "center" ? "auto" : 0,
         }}
       />
-      <Typography variant="h2" sx={{ color: light ? "#fbf6ee" : undefined }}>
+      <Typography variant="h2" sx={{ color: light ? "#e8f4fc" : undefined }}>
         {children}
       </Typography>
     </Box>

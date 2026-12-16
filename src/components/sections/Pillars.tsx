@@ -20,9 +20,9 @@ export default function Pillars() {
   return (
     <Section
       bg="#ffffff"
-      color="#000000"
+      color="#163160"
       sx={{
-        backgroundImage: "linear-gradient(180deg, rgba(23,20,17,0.18), rgba(23,20,17,0.08))",
+        backgroundImage: "linear-gradient(180deg, rgba(22,49,96,0.08), rgba(0,184,248,0.06))",
       }}
     >
       <Grid container spacing={0}>
@@ -35,8 +35,8 @@ export default function Pillars() {
               sx={{
                 px: 3,
                 py: { xs: 3, md: 1 },
-                borderRight: { md: index < 3 ? "1px solid #000000" : "none" },
-                borderBottom: { xs: index < 3 ? "1px solid #000000" : "none", md: "none" },
+                borderRight: { md: index < 3 ? "1px solid #c9d7e8" : "none" },
+                borderBottom: { xs: index < 3 ? "1px solid #c9d7e8" : "none", md: "none" },
                 textAlign: "center",
               }}
             >
@@ -49,19 +49,19 @@ export default function Pillars() {
                   display: "grid",
                   placeItems: "center",
                   border: "1px solid",
-                  borderColor: "#000000",
-                  color: "#000000",
+                  borderColor: "#163160",
+                  color: "#163160",
                 }}
               >
                 <Icon />
               </Box>
-              <Typography variant="overline" sx={{ display: "block", mb: 0.5, color: "#000000" }}>
+              <Typography variant="overline" sx={{ display: "block", mb: 0.5, color: "#163160" }}>
                 {item.subtitle}
               </Typography>
-              <Typography variant="h2" sx={{ color: "#000000", mb: 1.5 }}>
+              <Typography variant="h2" sx={{ color: "#163160", mb: 1.5 }}>
                 {item.title}
               </Typography>
-              <Typography sx={{ color: "#000000" }} align="center">
+              <Typography sx={{ color: "#07111f" }} align="center">
                 {item.body}
               </Typography>
             </Grid>

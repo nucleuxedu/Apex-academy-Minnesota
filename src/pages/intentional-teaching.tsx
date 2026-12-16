@@ -8,7 +8,7 @@ import { distinctivesLinks, whatSetsApart } from "@/data/site";
 
 const distinctive = whatSetsApart.find((item) => item.href === "/intentional-teaching") ?? {
   title: "Intentional Teaching",
-  image: "https://veritasclassical.org/wp-content/uploads/2024/09/Caring-Teachers_2024.png",
+  image: "/images/intentional-teaching.png",
   imageTitle: "Caring Teachers_2024",
 };
 const teacherQualities = [

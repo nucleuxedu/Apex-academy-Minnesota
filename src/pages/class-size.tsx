@@ -6,7 +6,7 @@ import { distinctivesLinks, whatSetsApart } from "@/data/site";
 
 const distinctive = whatSetsApart.find((item) => item.href === "/class-size") ?? {
   title: "Small Class Sizes",
-  image: "https://veritasclassical.org/wp-content/uploads/2024/09/Small-Class-Sizes.png",
+  image: "/images/small-classes.png",
   imageTitle: "Small Class Sizes",
 };
 
