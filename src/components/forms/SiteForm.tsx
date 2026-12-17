@@ -130,7 +130,7 @@ export default function SiteForm({ title, endpoint, fields, submitLabel = "Submi
       ) : null}
       {status === "error" ? (
         <Alert severity="error" sx={{ mt: 2 }}>
-          Something went wrong. Please try again or call 763.670.0793.
+          Something went wrong. Please try again or call 612-552-2939.
         </Alert>
       ) : null}
     </Box>

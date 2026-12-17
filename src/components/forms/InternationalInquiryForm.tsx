@@ -160,7 +160,7 @@ export default function InternationalInquiryForm() {
       ) : null}
       {status === "error" ? (
         <Alert sx={{ mt: 2 }} severity="error">
-          Something went wrong. Please try again or call 763.670.0793.
+          Something went wrong. Please try again or call 612-552-2939.
         </Alert>
       ) : null}
     </Box>

@@ -144,13 +144,13 @@ export default function HomePage() {
           <Grid container spacing={4} sx={{ alignItems: "center" }}>
             <Grid size={{ xs: 12, md: 9 }}>
               <Typography variant="overline" sx={{ display: "block", mb: 1.25, color: "secondary.main" }}>
-                Apex Preparatory Academy of Minnesota · Downtown St. Paul
+                Apex Preparatory Academy of Minnesota · 19 W Exchange St. Paul
               </Typography>
               <Typography variant="h2" sx={{ color: "#e8f4fc", fontSize: { xs: "1.35rem", md: "1.75rem" }, fontWeight: 400, mb: 2 }}>
                 Apex Preparatory Academy of Minnesota is a faith-based college preparatory institution committed to developing the whole student through academic excellence, elite athletic development, spiritual formation, and leadership.
               </Typography>
               <Typography variant="body1" sx={{ color: "rgba(232,244,252,0.82)", mb: 1.5 }}>
-                Located in downtown St. Paul, Minnesota, Apex provides domestic and international students with opportunities to pursue their academic and athletic goals in a structured, supportive, and culturally diverse environment.
+                Located in 19 W Exchange St. Paul, Minnesota, Apex provides domestic and international students with opportunities to pursue their academic and athletic goals in a structured, supportive, and culturally diverse environment.
               </Typography>
               <Typography variant="body1" sx={{ color: "rgba(232,244,252,0.82)" }}>
                 Our mission extends beyond preparing students for college and competitive athletics. We prepare young people to become responsible leaders, lifelong learners, and individuals of purpose who positively impact their communities and the world.
@@ -217,7 +217,7 @@ export default function HomePage() {
       >
         <Container maxWidth="md">
           <Typography variant="overline" sx={{ display: "block", mb: 1.5, color: "secondary.main" }}>
-            Downtown St. Paul, Minnesota
+            19 W Exchange St. Paul, Minnesota
           </Typography>
           <Box sx={{ width: 56, height: 2, bgcolor: "secondary.main", mx: "auto", mb: 2.5 }} />
           <Typography variant="h2" sx={{ color: "#e8f4fc", mb: 1.5 }}>

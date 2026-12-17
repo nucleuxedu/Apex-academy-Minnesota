@@ -3,16 +3,16 @@ export const site = {
   shortName: "Apex Prep",
   tagline: "Faith. Education. Athletics. Purpose.",
   description:
-    "Apex Preparatory Academy of Minnesota is a faith-based college preparatory institution in downtown St. Paul, Minnesota, developing tomorrow's leaders through academic excellence, elite athletic training, character development, and spiritual growth.",
+    "Apex Preparatory Academy of Minnesota is a faith-based college preparatory institution in 19 W Exchange St. Paul, Minnesota, developing tomorrow's leaders through academic excellence, elite athletic training, character development, and spiritual growth.",
   url: "https://apex-academy-minnesota.vercel.app/",
-  phoneDisplay: "763.670.0793",
+  phoneDisplay: "612-552-2939",
   phoneTel: "7636700793",
   admissionsPhoneDisplay: "651.462.3894",
   admissionsPhoneTel: "6514623894",
   factsPhoneDisplay: "1 877-303-3039",
   factsPhoneTel: "18773033039",
-  email: "info@apexacademyminnesota.org",
-  generalEmail: "info@apexacademyminnesota.org",
+  email: "Info@apamn.org",
+  generalEmail: "Info@apamn.org",
   presidentEmail: "President@apexacademyminnesota.org",
   hours: "Monday – Friday: 8:00 AM – 3:30 PM",
   taxId: "26-2949017",
@@ -31,13 +31,13 @@ export const site = {
   locations: [
     {
       title: "Apex Preparatory Academy of Minnesota",
-      lines: ["Downtown St. Paul Campus", "St. Paul, Minnesota"],
+      lines: ["19 W Exchange St", "St. Paul, Minnesota 55101"],
     },
   ],
   social: [
     { label: "Facebook", href: "https://www.facebook.com/apexacademyminnesota/" },
     { label: "Instagram", href: "https://www.instagram.com/apexacademyminnesota" },
-    { label: "Email", href: "mailto:info@apexacademyminnesota.org" },
+    { label: "Email", href: "mailto:Info@apamn.org" },
   ],
   apps: {
     android: {
@@ -52,7 +52,7 @@ export const site = {
     },
   },
   copyright:
-    "Apex Preparatory Academy of Minnesota is a faith-based college preparatory and athletic institution in Downtown St. Paul, Minnesota.",
+    "Apex Preparatory Academy of Minnesota is a faith-based college preparatory and athletic institution in 19 W Exchange St. Paul, Minnesota.",
   inquiryFormSrc: "https://api.leadconnectorhq.com/widget/form/uMUqtnL839IeTkgFajGQ",
   contactFormSrc: "https://api.leadconnectorhq.com/widget/form/QRvSMV7Wwj8onyoDkoZ7",
   givebutterId: "pdQN9j",
@@ -285,9 +285,9 @@ export const pathways = [
   },
   {
     title: "Residential Life",
-    kicker: "Downtown St. Paul",
+    kicker: "19 W Exchange St. Paul",
     href: "/student-life",
-    body: "Structured residential living, spiritual formation, mentorship, and campus life in the heart of downtown St. Paul, Minnesota.",
+    body: "Structured residential living, spiritual formation, mentorship, and campus life in the heart of 19 W Exchange St. Paul, Minnesota.",
   },
 ];
 

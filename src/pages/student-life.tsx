@@ -14,19 +14,19 @@ export default function StudentLifePage() {
   return (
     <PageShell
       title="Student Life - Apex Preparatory Academy of Minnesota"
-      description="Residential housing, downtown St. Paul campus life, spiritual development, and international student support at Apex Preparatory Academy of Minnesota."
+      description="Residential housing, 19 W Exchange St, St Paul, MN 55101 campus life, spiritual development, and international student support at Apex Preparatory Academy of Minnesota."
       showWhatSetsApart={false}
       showTestimonials={false}
       below={<Attractions />}
     >
       <Typography variant="overline" sx={{ display: "block", mb: 1, color: "text.secondary" }}>
-        Downtown St. Paul, Minnesota
+        19 W Exchange St, St Paul, MN 55101
       </Typography>
       <Typography variant="h1" sx={{ mb: 2 }}>
         Student Life at Apex
       </Typography>
       <Typography variant="body1" sx={{ mb: 2 }}>
-        Life at Apex Preparatory Academy of Minnesota is shaped by structure, responsibility, spiritual growth, and meaningful community. Located in downtown St. Paul, our campus brings together domestic and international students in a supportive, culturally diverse environment.
+        Life at Apex Preparatory Academy of Minnesota is shaped by structure, responsibility, spiritual growth, and meaningful community. Located at 19 W Exchange St, our campus brings together domestic and international students in a supportive, culturally diverse environment.
       </Typography>
       <Typography variant="body1" sx={{ mb: 3 }}>
         Students live within a consistent daily rhythm that balances academic excellence, athletic training, spiritual development, and personal accountability.

@@ -24,7 +24,7 @@ export default function DonatePage() {
         Support Apex
       </Typography>
       <Typography variant="body1" sx={{ mb: 2 }}>
-        Students at Apex Preparatory Academy of Minnesota are being intentionally prepared for life beyond the game. Through faith-based college preparatory education and elite athletic development in downtown St. Paul, we equip young people to become responsible leaders of purpose.
+        Students at Apex Preparatory Academy of Minnesota are being intentionally prepared for life beyond the game. Through faith-based college preparatory education and elite athletic development in 19 W Exchange St. Paul, we equip young people to become responsible leaders of purpose.
       </Typography>
       <Typography variant="body1" sx={{ mb: 2 }}>
         Your generosity funds student scholarships, academic resources, residential life, and athletic development. Both individual donors and corporate sponsors play a vital role in expanding access for deserving domestic and international students.

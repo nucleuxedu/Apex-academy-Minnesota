@@ -14,7 +14,7 @@ export default function AboutPage() {
   return (
     <PageShell
       title="About Apex - Apex Preparatory Academy of Minnesota"
-      description="Apex Preparatory Academy of Minnesota is a faith-based college preparatory institution in downtown St. Paul, Minnesota."
+      description="Apex Preparatory Academy of Minnesota is a faith-based college preparatory institution in 19 W Exchange St. Paul, Minnesota."
       showWhatSetsApart={false}
       sidebar={
         <>
@@ -40,7 +40,7 @@ export default function AboutPage() {
               <strong>For families:</strong> We partner with parents in guiding both domestic and international students in a structured, supportive community.
             </Typography>
             <Typography variant="body1" sx={{ mb: 1.25 }}>
-              <strong>For our community:</strong> Located in downtown St. Paul, we model excellence, integrity, and service to others.
+              <strong>For our community:</strong> Located in 19 W Exchange St. Paul, we model excellence, integrity, and service to others.
             </Typography>
             <Typography variant="body1">
               <strong>For educators & coaches:</strong> We affirm faculty and coaches in their calling to mentor student-athletes in mind, body, and spirit.
@@ -50,7 +50,7 @@ export default function AboutPage() {
       }
     >
       <Typography variant="overline" sx={{ display: "block", mb: 1, color: "text.secondary" }}>
-        Downtown St. Paul, Minnesota
+        19 W Exchange St. Paul, Minnesota
       </Typography>
       <Typography variant="h1" sx={{ mb: 2 }}>
         About Apex Preparatory Academy of Minnesota
@@ -59,7 +59,7 @@ export default function AboutPage() {
         Apex Preparatory Academy of Minnesota is a faith-based college preparatory institution committed to developing the whole student through academic excellence, elite athletic development, spiritual formation, and leadership.
       </Typography>
       <Typography variant="body1" sx={{ mb: 2 }}>
-        Located in downtown St. Paul, Minnesota, Apex provides domestic and international students with opportunities to pursue their academic and athletic goals in a structured, supportive, and culturally diverse environment.
+        Located in 19 W Exchange St. Paul, Minnesota, Apex provides domestic and international students with opportunities to pursue their academic and athletic goals in a structured, supportive, and culturally diverse environment.
       </Typography>
       <Typography variant="body1" sx={{ mb: 3 }}>
         Our mission extends beyond preparing students for college and competitive athletics. We prepare young people to become responsible leaders, lifelong learners, and individuals of purpose who positively impact their communities and the world.
