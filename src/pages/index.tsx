@@ -15,6 +15,7 @@ import SiteLink from "@/components/common/SiteLink";
 import WhatSetsApart from "@/components/sections/WhatSetsApart";
 import Testimonials from "@/components/sections/Testimonials";
 import Pillars from "@/components/sections/Pillars";
+import HeroCarousel from "@/components/sections/HeroCarousel";
 import { pathways, site } from "@/data/site";
 import { useInquiry } from "@/components/common/InquiryDialog";
 import { colors } from "@/theme/theme";
@@ -40,52 +41,22 @@ export default function HomePage() {
           bgcolor: colors.ink,
         }}
       >
-        <Box
-          component="video"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          sx={{
-            position: "absolute",
-            inset: 0,
-            width: "100%",
-            height: "100%",
-            objectFit: "cover",
-            display: { xs: "block", md: "none" },
-          }}
-        >
-          <source src={site.homepageVideoMobile} type="video/mp4" />
-        </Box>
-        <Box
-          component="video"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          sx={{
-            position: "absolute",
-            inset: 0,
-            width: "100%",
-            height: "100%",
-            objectFit: "cover",
-            display: { xs: "none", md: "block" },
-          }}
-        >
-          <source src={site.homepageVideoDesktop} type="video/mp4" />
-        </Box>
+        <HeroCarousel />
         <Box
           sx={{
             position: "absolute",
             inset: 0,
+            zIndex: 1,
+            pointerEvents: "none",
             background:
               "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(7,17,31,0.55) 45%, rgba(0,0,0,0.92) 100%)",
           }}
         />
-        <Container maxWidth="xl" sx={{ position: "relative", pb: { xs: 7, md: 10 }, pt: 8 }}>
-          <Box sx={{ maxWidth: 820 }}>
+        <Container
+          maxWidth="xl"
+          sx={{ position: "relative", zIndex: 2, pb: { xs: 7, md: 10 }, pt: 8, pointerEvents: "none" }}
+        >
+          <Box sx={{ maxWidth: 820, pointerEvents: "auto" }}>
             <Typography variant="overline" sx={{ display: "block", mb: 2, color: "secondary.main" }}>
               Faith. Education. Athletics. Purpose.
             </Typography>
